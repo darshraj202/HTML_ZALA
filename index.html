@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <img class="image-gradient" src="gradient.png" alt="gradient">
+    <div class="layer-blur"></div>
+
+    <div class="container">
+        <header>
+            <h1 class="LOGO">ZALA</h1>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Content</a>
+                <a href="#">Features</a>
+
+                <button class="btn-signing">Signing</button>
+            </nav>
+        </header>
+
+        <main class="hero">
+            <div class="content">
+                <div class="tag-box">
+                    <div class="tag">Information</div>
+                </div>
+
+                <h1>Hi , My name is Darshraj and i am
+                    <span id="element" class="element"></span>
+                </h1>
+
+                <p class="discription">
+                    I am a collage student and making projets my self with the help(Refrence) of AI
+                </p>
+
+                <div class="buttons">
+                    <a href="#" class="btn-get-started">Documentation </a>
+                    <a href="#" class="btn-signing-main">GetCode </a>
+                </div>
+            </div>
+
+            <spline-viewer class="robo"
+                url="https://prod.spline.design/JxgBGsBDl0yxDPJO/scene.splinecode">
+            </spline-viewer>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer', 'Gamer', 'Developer','Student'],
+            typeSpeed: 50,
+        });
+    </script>
+
+    <script type="module"
+        src="https://unpkg.com/@splinetool/viewer@1.12.28/build/spline-viewer.js"></script>
+</body>
+
+</html>
